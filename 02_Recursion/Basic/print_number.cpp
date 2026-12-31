@@ -1,18 +1,16 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-void printNumber(int i , int n){
-    
-    if(i<1) return;
+void print(int i,int n){
+    if(i>n) return;
 
-    printNumber(i-1,n);
     cout<<i<<endl;
-
+    print(i+1,n);
 }
 int main(){
     int n;
     cout<<"Enter a number : ";
     cin>>n;
 
-    printNumber(n,n);
+    print(0,n);
 }

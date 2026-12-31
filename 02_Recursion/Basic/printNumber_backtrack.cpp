@@ -1,15 +1,16 @@
 #include<bits/stdc++.h>
 using namespace std;
 
-int fact(int n){
- if(n==0) return 1;
+void print(int i,int n){
+    if(i<1) return;
 
- return n*fact(n-1);
+    print(i-1,n);
+    cout<<i<<endl;
 }
 int main(){
     int n;
     cout<<"Enter a number : ";
     cin>>n;
 
-    cout<<fact(n);
+    print(n,n);
 }

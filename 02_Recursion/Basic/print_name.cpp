@@ -1,12 +1,11 @@
-#include<bits\stdc++.h>
+#include<bits/stdc++.h>
 using namespace std;
 
 void print(int i,int n){
-    if(i>n) return;
+     if(i>n) return;
 
-    cout<<"Sahil"<<endl;
-
-    print(i+1,n);
+     cout<<"Sahil"<<endl;
+     print(i+1,n);
 }
 int main(){
     int n;
